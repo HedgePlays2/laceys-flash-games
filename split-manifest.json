@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "partSize": 20000000,
+  "files": {
+    "index.pck": {
+      "size": 926716368,
+      "sha256": "225882e9bc9fec8eb9751a326f32cb66f8634dfe57fd5169bdd6f33391327738",
+      "parts": [
+        "index.pck.parts/part-000.bin",
+        "index.pck.parts/part-001.bin",
+        "index.pck.parts/part-002.bin",
+        "index.pck.parts/part-003.bin",
+        "index.pck.parts/part-004.bin",
+        "index.pck.parts/part-005.bin",
+        "index.pck.parts/part-006.bin",
+        "index.pck.parts/part-007.bin",
+        "index.pck.parts/part-008.bin",
+        "index.pck.parts/part-009.bin",
+        "index.pck.parts/part-010.bin",
+        "index.pck.parts/part-011.bin",
+        "index.pck.parts/part-012.bin",
+        "index.pck.parts/part-013.bin",
+        "index.pck.parts/part-014.bin",
+        "index.pck.parts/part-015.bin",
+        "index.pck.parts/part-016.bin",
+        "index.pck.parts/part-017.bin",
+        "index.pck.parts/part-018.bin",
+        "index.pck.parts/part-019.bin",
+        "index.pck.parts/part-020.bin",
+        "index.pck.parts/part-021.bin",
+        "index.pck.parts/part-022.bin",
+        "index.pck.parts/part-023.bin",
+        "index.pck.parts/part-024.bin",
+        "index.pck.parts/part-025.bin",
+        "index.pck.parts/part-026.bin",
+        "index.pck.parts/part-027.bin",
+        "index.pck.parts/part-028.bin",
+        "index.pck.parts/part-029.bin",
+        "index.pck.parts/part-030.bin",
+        "index.pck.parts/part-031.bin",
+        "index.pck.parts/part-032.bin",
+        "index.pck.parts/part-033.bin",
+        "index.pck.parts/part-034.bin",
+        "index.pck.parts/part-035.bin",
+        "index.pck.parts/part-036.bin",
+        "index.pck.parts/part-037.bin",
+        "index.pck.parts/part-038.bin",
+        "index.pck.parts/part-039.bin",
+        "index.pck.parts/part-040.bin",
+        "index.pck.parts/part-041.bin",
+        "index.pck.parts/part-042.bin",
+        "index.pck.parts/part-043.bin",
+        "index.pck.parts/part-044.bin",
+        "index.pck.parts/part-045.bin",
+        "index.pck.parts/part-046.bin"
+      ]
+    },
+    "index.wasm": {
+      "size": 37700666,
+      "sha256": "26b61ce95247012ab3dca3ff51e96d1cdbff44ee91a8c20a83e150afca83f1b6",
+      "parts": [
+        "index.wasm.parts/part-000.bin",
+        "index.wasm.parts/part-001.bin"
+      ]
+    }
+  }
+}
